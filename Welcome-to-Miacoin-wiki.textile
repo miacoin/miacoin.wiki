@@ -1,0 +1,5 @@
+Welcome to the miacoin wiki!
+if you have any problem contact me.
+For help how setup your wallet look:
+
+"Setting up your Miacoin wallet":https://github.com/miacoin/miacoin/wiki/Setting-up-your-Miacoin-wallet
