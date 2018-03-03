@@ -1,0 +1,48 @@
+Download & install the MIACOIN client
+First, you will need to download the latest MIAC client. Once you have downloaded the client, you'll have a few hours of syncing to catch up with the network block history. The time to complete this step will vary based on internet connection speed, and computer processing speed. This step is required in order to start sending/receiving payments, as well as mining. Once you have downloaded, installed, and synced the client, it will look like the image below without recent transactions.
+
+!https://www.miacoin.net/img/setupimg/wallet_windows.png(wallet miacoin)!
+
+Verify that the MIAC client is synced
+To verify that your client is syncing with the network, make sure the qt-client is displaying the status bar. This will appear at the bottom of the MIAC client window, and will look like the image below.
+
+!https://www.miacoin.net/img/setupimg/status-display.gif(setup wallet)!
+
+If you have some problem with connections like 0 connections on the right down your wallet:
+create a text file and copy and paste:
+
+rpcuser=rpc_miacoin
+rpcpassword=69c863e3356d3dae95df454a1
+rpcallowip=127.0.0.1
+rpcport=32485
+listen=1
+server=1
+addnode=212.237.47.59
+addnode=80.211.189.203
+
+
+"...More node":http://80.211.189.203/?page=peers
+
+"DOWNLOAD.RAR":https://www.miacoin.net/files/miacoin.rar 
+
+"DOWLOAD.ZIP":https://www.miacoin.net/files/miacoin.zip
+
+Save as miacoin.conf and put it on the folder Miacoin. 
+* ( For windows) C:\Users\yourusername\AppData\Roaming\Miacoin
+* ( For MacOS) ~/Library/Application Support/Miacoin
+
+!https://www.miacoin.net/img/setupimg/AppData-Roaming.jpg(APPDATA)!
+
+like thise:
+
+!https://www.miacoin.net/img/setupimg/Miacoin-appdata.png(setup miacoin)!
+
+Close the wallet and open again. * For MacOS it's the same!
+
+The amount of block history downloaded should surpass 50,000 blocks. Once you see the green check appear at the bottom right hand of your MIAC client, you are now fully synced. To avoid long sync times in the future, please open your MIAC client often. You can close your MIAC client after the sync is complete.
+
+!https://www.miacoin.net/img/setupimg/fully-synced.gif(sinched)!
+
+ongratulations! You have just set up your MIAC wallet. Now it's time to secure your MIAC wallet. This step is highly recommended to prevent your coins from being spent if someone should get your wallet.dat file.
+
+Here you can view the source complete: "Setup Miacoin Wallet":https://www.miacoin.net/setting-up-your-miacoin-wallet.html
